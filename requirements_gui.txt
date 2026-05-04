@@ -1,0 +1,12 @@
+# GUI dependencies
+customtkinter>=5.0
+Pillow>=9.0
+
+# Base analysis dependencies
+tifffile
+opencv-python-headless
+matplotlib
+numpy
+pandas
+nd2
+scipy

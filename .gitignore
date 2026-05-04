@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+
+# Data files (large binary)
+*.nd2
+*.tif
+*.tiff
+*.ome.tif
+单液滴_nd2/
+多液滴_tif/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Output directories
+output/
+*/output/
